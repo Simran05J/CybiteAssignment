@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "786312873891",
+    "project_id": "ryan-international-schoo-a7bb0",
+    "storage_bucket": "ryan-international-schoo-a7bb0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:786312873891:android:89839cf039c4b691bc3c16",
+        "android_client_info": {
+          "package_name": "com.example.school_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "786312873891-hp8b7ldghc9vfdqcmv6k7060m0rlsqek.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.school_app",
+            "certificate_hash": "55ede11821d018e5fb195a002bf02339a99d48b5"
+          }
+        },
+        {
+          "client_id": "786312873891-3s30832mk4iudvp97iincp2fvqc8lddu.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCgCX4tbDe-V37UIYbU8YVd3r3DJEngxUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "786312873891-3s30832mk4iudvp97iincp2fvqc8lddu.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
